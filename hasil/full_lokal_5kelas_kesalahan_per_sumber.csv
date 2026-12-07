@@ -1,0 +1,6 @@
+kelas,sumber,jumlah,salah,tingkat_salah
+kaca,lokal,144,16,0.1111
+kertas,lokal,273,16,0.0586
+logam,lokal,166,11,0.0663
+plastik,lokal,183,14,0.0765
+residu,lokal,142,12,0.0845

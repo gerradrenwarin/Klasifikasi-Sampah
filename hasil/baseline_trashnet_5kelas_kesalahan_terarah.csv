@@ -1,0 +1,14 @@
+benar,prediksi,jumlah,persen_dari_kelas_benar
+plastik,kaca,12,9.6
+kaca,logam,10,9.35
+plastik,logam,7,5.6
+kertas,residu,5,2.53
+kaca,plastik,4,3.74
+plastik,kertas,4,3.2
+kertas,logam,4,2.02
+logam,kaca,2,2.9
+logam,kertas,2,2.9
+residu,kertas,2,9.52
+plastik,residu,2,1.6
+kaca,kertas,1,0.93
+residu,plastik,1,4.76

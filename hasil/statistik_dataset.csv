@@ -1,0 +1,9 @@
+sumber,atribut,n,mean,std,min,max
+lokal,lebar (px),7010,288.16,222.15,42.0,6270.0
+lokal,tinggi (px),7010,243.47,190.31,42.0,5625.0
+lokal,kecerahan (0-255),7010,183.29,48.67,13.54,254.48
+lokal,keseragaman latar: std piksel tepi (kecil = polos),7010,33.51,22.28,0.0,126.58
+trashnet,lebar (px),2524,512.0,0.0,512.0,512.0
+trashnet,tinggi (px),2524,384.0,0.0,384.0,384.0
+trashnet,kecerahan (0-255),2524,164.67,20.0,77.92,224.41
+trashnet,keseragaman latar: std piksel tepi (kecil = polos),2524,38.02,15.8,4.56,106.7

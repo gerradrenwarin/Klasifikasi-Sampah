@@ -1,0 +1,37 @@
+{
+  "tag": "full_cnn_scratch_semua_6kelas",
+  "n": 1344,
+  "accuracy": 0.5655,
+  "balanced_accuracy": 0.5697,
+  "akurasi_mayoritas": 0.3058,
+  "precision_per_kelas": {
+    "kaca": 0.5672,
+    "kertas": 0.6639,
+    "logam": 0.6419,
+    "organik": 0.5625,
+    "plastik": 0.698,
+    "residu": 0.3414
+  },
+  "recall_per_kelas": {
+    "kaca": 0.5377,
+    "kertas": 0.5912,
+    "logam": 0.4222,
+    "organik": 0.5806,
+    "plastik": 0.5802,
+    "residu": 0.7063
+  },
+  "macro_f1": 0.5587,
+  "weighted_f1": 0.5725,
+  "f1_per_kelas": {
+    "kaca": 0.5521,
+    "kertas": 0.6255,
+    "logam": 0.5094,
+    "organik": 0.5714,
+    "plastik": 0.6337,
+    "residu": 0.4603
+  },
+  "arsitektur": "cnn_scratch",
+  "parameter": 391398,
+  "ukuran_mb": 4.79,
+  "ms_per_gambar": 3622.6
+}

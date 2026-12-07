@@ -1,0 +1,11 @@
+kelas_a,kelas_b,jumlah_tertukar
+kertas,plastik,34
+kertas,residu,29
+kaca,plastik,27
+kaca,logam,21
+kertas,logam,15
+kaca,residu,13
+kaca,kertas,11
+logam,plastik,9
+logam,residu,6
+plastik,residu,2

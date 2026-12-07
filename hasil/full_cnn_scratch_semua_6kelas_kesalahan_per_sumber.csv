@@ -1,0 +1,12 @@
+kelas,sumber,jumlah,salah,tingkat_salah
+kaca,lokal,144,69,0.4792
+kaca,trashnet,68,29,0.4265
+kertas,lokal,273,121,0.4432
+kertas,trashnet,138,47,0.3406
+logam,lokal,166,88,0.5301
+logam,trashnet,59,42,0.7119
+organik,lokal,93,39,0.4194
+plastik,lokal,183,88,0.4809
+plastik,trashnet,60,14,0.2333
+residu,lokal,142,40,0.2817
+residu,trashnet,18,7,0.3889

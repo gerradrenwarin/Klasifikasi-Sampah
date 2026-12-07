@@ -1,0 +1,37 @@
+{
+  "tag": "full_semua_6kelas",
+  "n": 1344,
+  "accuracy": 0.9033,
+  "balanced_accuracy": 0.8925,
+  "akurasi_mayoritas": 0.3058,
+  "precision_per_kelas": {
+    "kaca": 0.8947,
+    "kertas": 0.9315,
+    "logam": 0.8708,
+    "organik": 0.8966,
+    "plastik": 0.9316,
+    "residu": 0.8545
+  },
+  "recall_per_kelas": {
+    "kaca": 0.8821,
+    "kertas": 0.927,
+    "logam": 0.9289,
+    "organik": 0.8387,
+    "plastik": 0.8971,
+    "residu": 0.8812
+  },
+  "macro_f1": 0.8942,
+  "weighted_f1": 0.9033,
+  "f1_per_kelas": {
+    "kaca": 0.8884,
+    "kertas": 0.9293,
+    "logam": 0.8989,
+    "organik": 0.8667,
+    "plastik": 0.914,
+    "residu": 0.8677
+  },
+  "arsitektur": "efficientnetb0",
+  "parameter": 4057257,
+  "ukuran_mb": 33.47,
+  "ms_per_gambar": 1738.5
+}

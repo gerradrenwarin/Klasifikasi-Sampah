@@ -1,0 +1,8 @@
+Lapisan,Bentuk keluaran,Parameter,Keterangan
+Input,"(224, 224, 3)",0,Piksel 0-255
+Augmentasi (4 lapisan),"(224, 224, 3)",0,Aktif hanya saat pelatihan
+EfficientNetB0 (tanpa kepala),"(7, 7, 1280)",4049571,Bobot ImageNet; dibekukan pada tahap 1
+Global average pooling,(1280),0,Rerata spasial tiap peta fitur
+"Dropout (0,3)",(1280),0,Regularisasi
+Dense + softmax,(6),7686,1280 x 6 + 6 bias; 5 keluaran (6.405) pada baseline
+Total,,4057257,Parameter terlatih tahap 1: 7.686

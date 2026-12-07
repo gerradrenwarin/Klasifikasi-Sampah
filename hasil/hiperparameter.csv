@@ -1,0 +1,10 @@
+﻿Parameter,Tahap 1 (kepala klasifikasi),Tahap 2 (fine-tuning)
+Lapisan yang dilatih,Kepala klasifikasi; backbone dibekukan,40 lapisan terakhir backbone; batch normalization tetap beku
+Learning rate (Adam),1 x 10^-3,1 x 10^-5
+Epoch maksimum,10,20
+Batch size,32,32
+Loss,Sparse categorical cross-entropy dengan bobot kelas,Sama
+Early stopping,"Pantau val_loss, sabar 5 epoch, kembalikan bobot terbaik",Sama
+Penurunan learning rate,"Faktor 0,3, sabar 2 epoch (minimum 1 x 10^-7)",Sama
+Dropout,"0,3","0,3"
+Seed acak,42,42

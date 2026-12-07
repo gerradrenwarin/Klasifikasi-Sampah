@@ -1,0 +1,34 @@
+{
+  "tag": "baseline_cnn_scratch_trashnet_5kelas",
+  "n": 520,
+  "accuracy": 0.6788,
+  "balanced_accuracy": 0.6955,
+  "akurasi_mayoritas": 0.3808,
+  "precision_per_kelas": {
+    "kaca": 0.6923,
+    "kertas": 0.8303,
+    "logam": 0.6452,
+    "plastik": 0.6934,
+    "residu": 0.2769
+  },
+  "recall_per_kelas": {
+    "kaca": 0.5888,
+    "kertas": 0.6919,
+    "logam": 0.5797,
+    "plastik": 0.76,
+    "residu": 0.8571
+  },
+  "macro_f1": 0.6291,
+  "weighted_f1": 0.6906,
+  "f1_per_kelas": {
+    "kaca": 0.6364,
+    "kertas": 0.7548,
+    "logam": 0.6107,
+    "plastik": 0.7252,
+    "residu": 0.4186
+  },
+  "arsitektur": "cnn_scratch",
+  "parameter": 391141,
+  "ukuran_mb": 4.79,
+  "ms_per_gambar": 3989.6
+}

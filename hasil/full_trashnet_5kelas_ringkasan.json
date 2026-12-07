@@ -1,0 +1,37 @@
+{
+  "tag": "full_trashnet_5kelas",
+  "n": 343,
+  "accuracy": 0.8659,
+  "balanced_accuracy": 0.8218,
+  "akurasi_mayoritas": 0.4023,
+  "precision_per_kelas": {
+    "kaca": 0.8429,
+    "kertas": 0.9841,
+    "logam": 0.8571,
+    "organik": 0.0,
+    "plastik": 0.8596,
+    "residu": 0.4783
+  },
+  "recall_per_kelas": {
+    "kaca": 0.8676,
+    "kertas": 0.8986,
+    "logam": 0.9153,
+    "organik": 0.0,
+    "plastik": 0.8167,
+    "residu": 0.6111
+  },
+  "macro_f1": 0.6757,
+  "weighted_f1": 0.8744,
+  "f1_per_kelas": {
+    "kaca": 0.8551,
+    "kertas": 0.9394,
+    "logam": 0.8852,
+    "organik": 0.0,
+    "plastik": 0.8376,
+    "residu": 0.5366
+  },
+  "arsitektur": "efficientnetb0",
+  "parameter": 4057257,
+  "ukuran_mb": 33.47,
+  "ms_per_gambar": 1692.3
+}

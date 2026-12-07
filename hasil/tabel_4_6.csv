@@ -1,0 +1,6 @@
+﻿Kode,Model,Data uji,N,Accuracy,Macro-F1
+S1,Baseline,"TrashNet, 5 kelas",520,"0,8923","0,8619"
+S2,Baseline,"Foto lokal, 5 kelas",908,"0,5088","0,4544"
+S3,Model akhir,"TrashNet, 5 kelas",343,"0,8659","0,6757"
+S4,Model akhir,"Foto lokal, 5 kelas",908,"0,9240","0,7696"
+S5,Model akhir,"Gabungan, 6 kelas",1.344,"0,9033","0,8942"
